@@ -1,0 +1,74 @@
+:root {
+  color-scheme: dark;
+  --bg: #0e0f12;
+  --panel: #1b1e26;
+  --text: #f4f5f8;
+  --muted: #a8b0bf;
+  --accent: #78dce8;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  background: var(--panel);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+button, input[type="file"] {
+  background: #252a35;
+  color: var(--text);
+  border: 1px solid #3a4254;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+button:disabled {
+  opacity: 0.4;
+}
+
+.hint { color: var(--muted); }
+
+#status { margin: 14px 0; color: var(--accent); }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.hidden {
+  position: fixed;
+  left: -99999px;
+  top: -99999px;
+}

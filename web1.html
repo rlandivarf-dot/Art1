@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web 1 · Ilustraciones Generativas</title>
+  <link rel="stylesheet" href="web1/styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.3/p5.min.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Web 1 · Ilustraciones Generativas desde Audio</h1>
+    <p class="hint">Carga múltiples audios para generar una ilustración única por pista y exportar resúmenes para Web 2.</p>
+
+    <section class="panel">
+      <label for="audioInput">Seleccionar audios</label>
+      <input id="audioInput" type="file" accept="audio/*" multiple />
+      <button id="processBtn">Procesar audios</button>
+      <button id="exportManifestBtn" disabled>Descargar manifest.json</button>
+      <button id="exportSheetBtn" disabled>Descargar hoja de impresión</button>
+    </section>
+
+    <section id="status"></section>
+    <section id="gallery" class="gallery"></section>
+    <section id="sketchHost" class="hidden"></section>
+  </main>
+
+  <script src="shared/descriptor.js"></script>
+  <script src="web1/web1.js"></script>
+</body>
+</html>
