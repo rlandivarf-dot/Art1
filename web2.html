@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web 2 · Reconocimiento de Ilustraciones</title>
+  <link rel="stylesheet" href="web2/styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.3/p5.min.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Web 2 · Cámara + Detección Automática</h1>
+    <p class="hint">Cargar <code>manifest.json</code>, activar cámara y apuntar a ilustraciones impresas.</p>
+
+    <section class="panel">
+      <button id="startBtn">Activar cámara y audio</button>
+      <input id="manifestInput" type="file" accept="application/json" />
+      <span id="status">Esperando inicio…</span>
+    </section>
+
+    <section class="layout">
+      <div id="canvasHost"></div>
+      <aside>
+        <h3>Detectadas</h3>
+        <ul id="detectedList"></ul>
+        <h3>Última coincidencia</h3>
+        <p id="matchInfo">Sin coincidencias aún.</p>
+      </aside>
+    </section>
+  </main>
+
+  <script src="shared/descriptor.js"></script>
+  <script src="web2/web2.js"></script>
+</body>
+</html>
